@@ -1,0 +1,6 @@
+{
+  "name": "Quiz Battle 1vs1",
+  "description": "Platform kuis kuisan 1vs1 secara real-time dengan status pemain (presence), pemulihan koneksi, aktivitas log, serta statistik lengkap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
